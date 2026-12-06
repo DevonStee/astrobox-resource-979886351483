@@ -144,6 +144,16 @@
     }
   },
   "ext": {
+    "i18n": {
+      "en": {
+        "name": "TILE RISE",
+        "description": "TILE RISE — Bauhaus tiles, sunrise\n\nA poster on AOD; raise your wrist to wake the screen and the tiles move one by one.\nCurrently supports Xiaomi Smart Band 10 (NFC) / 11 (NFC) / 9 Pro / 10 Pro / REDMI Watch 6\nUpdate: added a REDMI Watch 6 version\nDue to AstroBox platform limits, Live Photos can't be uploaded. To see the screen-on and AOD animations, and detailed instructions on how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好"
+      },
+      "ja": {
+        "name": "TILE RISE",
+        "description": "TILE RISE — バウハウスのタイル、日の出\n\n常時表示(AOD)はポスター、手首を上げて画面が点灯するとタイルが一枚ずつリズムよく動きます。\n現在、Xiaomi Smart Band 10（NFC）/ 11（NFC）/ 9 Pro / 10 Pro / REDMI Watch 6に対応しています。\n更新：REDMI Watch 6版を追加しました。\nAstroBoxの仕様上、Live Photoをアップロードできません。画面点灯時と常時表示(AOD)のアニメーション、詳しい使い方の説明は、小紅書（RedNote）@叫我Brin就好 をご覧ください。"
+      }
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
